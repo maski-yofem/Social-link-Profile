@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    background-color: var(--bg-main);
+    font-family: 'Inter', sans-serif;
+    padding: 1rem;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 50rem;
+    width: min(90%, 25rem);
+    border-radius: 1rem;
+    padding: 2rem;
+    background-color: var(--bg-card);
+}
+
+.container .avatar{
+    display: flex;
+    align-self: center;
+    margin-bottom: 2rem;
+}
+
+.container .avatar .photo-profile{
+    border-radius: 50%;
+    height: clamp(6rem, 15vw, 8rem);
+    transition: 0.4s ease-in-out;
+}
+
+.container .avatar .photo-profile:hover{
+    cursor: pointer;
+    scale: 1.2;
+}
+
+.container .info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .5rem;
+}
+
+.container .info h1{
+    font-size: clamp(1.6rem, 2.5vw, 2rem);
+    color: var(--text-primary);
+    font-weight: 700;
+}
+
+.container .info h2{
+    font-size: clamp(1rem, 2vw, 1.4rem);
+    color: var(--highlight);
+}
+
+.container .description p{
+    font-size: clamp(1rem, .5vw, 1.2rem);
+    color: var(--text-primary);
+    font-weight: 200;
+    margin: 2rem 0;
+    text-align: center;
+}
+
+.links{
+    margin: 1rem 0;
+}
+
+.links .social-links{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.links .social-links .media-links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-primary);
+    font-weight: 600;
+    gap: 2rem;
+    background-color: var(--bg-button);
+    height: clamp(3.5rem, 5vw, 4rem);
+    width: 20rem;
+    border-radius: .5rem;
+    padding: 1rem;
+    transition: 0.5s ease-in-out;
+}
+
+.links .social-links .media-links:hover{
+    background-color: var(--highlight); 
+    color: #000;  
+    cursor: url(../images/hand-pointer-solid.svg), auto;
+}
